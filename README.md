@@ -36,7 +36,7 @@ Currently working under the [Zerocracy](https://www.zerocracy.com/) management s
 </td>
   </tr>
   <tr>
-    <td><b>Backend</b></td>
+    <td><b>Backend</b></td>`
     <td>
 
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
@@ -55,6 +55,7 @@ Currently working under the [Zerocracy](https://www.zerocracy.com/) management s
 
 ![DDD](https://img.shields.io/badge/-DDD-6C3483?style=flat&logoColor=white)
 ![TDD](https://img.shields.io/badge/-TDD-5C4033?style=flat&logoColor=white)
+![PDD](https://img.shields.io/badge/-PDD-5C4033?style=flat&logoColor=white)
 
 </td>
   </tr>
