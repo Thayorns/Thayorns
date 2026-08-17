@@ -1,4 +1,4 @@
-## JS developer & open source contributor
+## Backend developer & open source contributor
 
 Looking for open source projects to contribute to, internships, or job opportunities
 
