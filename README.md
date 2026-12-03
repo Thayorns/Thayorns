@@ -36,7 +36,7 @@ Currently working under the [Zerocracy](https://www.zerocracy.com/) management s
 </td>
   </tr>
   <tr>
-    <td><b>Backend</b></td>`
+    <td><b>Backend</b></td>
     <td>
 
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
