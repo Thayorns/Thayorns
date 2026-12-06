@@ -104,11 +104,7 @@ Currently working under the [Zerocracy](https://www.zerocracy.com/) management s
 
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![Redux Toolkit](https://img.shields.io/badge/-Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-![Sublime Text](https://img.shields.io/badge/-Sublime_Text-FF9800?style=flat&logo=sublime-text&logoColor=white)
 ![ESLint](https://img.shields.io/badge/-ESLint-4B32C3?style=flat&logo=eslint&logoColor=white)
-![DeepSeek](https://img.shields.io/badge/-DeepSeek-4D6BFE?style=flat&logoColor=white)
-![Gemini](https://img.shields.io/badge/-Gemini_2.5_Flash-8E75B2?style=flat&logo=google-gemini&logoColor=white)
 ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat&logo=anthropic&logoColor=white)
 
 </td>
